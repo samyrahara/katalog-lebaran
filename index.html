@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7fa">
+  <meta name="description" content="Kue Lebaran rumahan pilihan dari Dapoer Endoel. Temukan favoritmu dan pesan langsung lewat WhatsApp.">
+  <title>Dapoer endoel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#beranda" aria-label="Dapoer Endoel, beranda">
+        <span class="brand-mark" aria-hidden="true">rr</span>
+        <span>Dapoer<span class="brand-light">Endoel</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Menu utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#favorit">Kategori</a>
+        <a href="#produk">Produk Terlaris</a>
+        <a class="nav-cta" href="#tentang">Tentang Toko</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Kue Lebaran Terbaik<br><em>Renyah &amp; Lezat.</em></h1>
+          <p class="hero-description">Nikmati berbagai macam kue kering dan hampers Lebaran buatan tangan, siap dipesan lewat WhatsApp dengan mudah.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#produk">Lihat Produk</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="Foto/hero-lebaran.png" alt="Aneka kue kering Lebaran tanpa stroberi">
+          <div class="hero-image-note"><span>BUATAN RUMAH</span><strong>Untuk momen<br>yang istimewa.</strong></div>
+          <span class="hero-image-index">Dapoer Endoel · 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="favorites section-pad" id="favorit">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">DARI DAPUR KAMI</p>
+            <h2>Produk Terlaris<span class="accent-dot">.</span></h2>
+          </div>
+        </div>
+        <div class="category-row" id="category-list" aria-label="Pilih kategori kue"></div>
+        <div class="favorite-grid" id="favorite-list"></div>
+      </div>
+    </section>
+
+    <section class="products section-pad" id="produk">
+      <div class="container">
+        <div class="section-heading product-heading">
+          <div>
+            <p class="eyebrow">DIBUAT DENGAN HATI</p>
+            <h2>Produk<span class="accent-dot">.</span></h2>
+          </div>
+          <span id="product-count" class="product-count"></span>
+        </div>
+        <div class="product-grid" id="product-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+   <section class="about section-pad" id="tentang">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85" alt="Kue rumahan yang dipersiapkan untuk dibagikan" loading="lazy">
+          <span class="photo-stamp">RUMAHAN<br>SEPENUH HATI</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">TENTANG Dapoer Endoel</p>
+          <h2>Rasa rumahan,<br><em>cerita bersama.</em></h2>
+          <p>Dapoer Endoel berawal dari dapur rumah dan keinginan sederhana: menghadirkan kue yang enak untuk dibagi bersama orang-orang tersayang. Setiap pesanan kami siapkan dengan teliti, dalam jumlah kecil, agar terasa istimewa sampai ke meja tamu.</p>
+          <p>Terima kasih sudah menjadikan kue kami bagian dari momen berhargamu.</p>
+          <a class="text-link" href="#kunjungi">Jam buka &amp; lokasi <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section-pad" id="kunjungi">
+      <div class="container">
+        <div class="visit-heading">
+          <p class="eyebrow">KAMI TUNGGU PESANANMU</p>
+          <h2>Lokasi Toko<span class="accent-dot">.</span></h2>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card location-card">
+            <div class="visit-split">
+              <div class="hours-box">
+                <span class="visit-icon" aria-hidden="true">🕒</span>
+                <p class="eyebrow">JAM BUKA</p>
+                <h3>Senin – Sabtu</h3>
+                <p class="visit-muted">08.00 – 20.00 WIB</p>
+                <p class="hours-status"><span class="status-dot"></span> Minggu &amp; hari besar: pre-order</p>
+              </div>
+
+              <div class="location-box">
+                <span class="visit-icon" aria-hidden="true">⌖</span>
+                <p class="eyebrow">LOKASI TOKO</p>
+                <h3 id="store-address"></h3>
+                <p id="store-location-note" class="visit-muted"></p>
+                <a class="text-link" id="map-link" href="#kunjungi" target="_blank" rel="noopener noreferrer">Lihat di peta <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-panel" id="map-panel" aria-label="Peta lokasi toko">
+            <div class="map-placeholder">
+              <span class="map-pin" aria-hidden="true">⌖</span>
+              <strong>Peta Dapoer Endoel</strong>
+              <span>Tambahkan alamat toko di data.js</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-banner">
+          <div><p class="eyebrow">PESAN VIA WHATSAPP</p><h3>Yuk, ngobrol soal kue favoritmu.</h3></div>
+          <a class="button button-light" id="contact-link" href="#kunjungi" target="_blank" rel="noopener noreferrer">Chat Sekarang <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#beranda"><span class="brand-mark" aria-hidden="true">rr</span><span>Dapoer<span class="brand-light">Endoel</span></span></a>
+      <span>Dibuat dengan sepenuh hati, untuk hari yang istimewa.</span>
+      <a href="#beranda">Kembali ke atas ↑</a>
+      <span>Dapoer Endoel</span>
+    </div>
+  </footer>
+</body>
+</html>
